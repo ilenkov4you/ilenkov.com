@@ -14,5 +14,5 @@
 
 - [Personal website](https://ilenkov.com/): about, book, talks, ventures, media, contact
 - [LinkedIn](https://www.linkedin.com/in/dmitriiilenkov/)
-- [pmclub](https://pmclub.pro/en)
-- [P3.express course](https://p3express.com/course)
+- [pmclub](https://p3express.com/about/)
+- [P3.express course](https://p3express.com/courses/p3express/)
